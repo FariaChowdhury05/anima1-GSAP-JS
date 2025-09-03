@@ -1,0 +1,49 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 200vh;
+}
+
+#parentDiv {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.div {
+  height: 200px;
+  width: 200px;
+}
+
+#div1 {
+  background-color: red;
+  border-radius: 50%;
+}
+#div2 {
+  background-color: blue;
+  border-radius: 50%;
+}
+#div3 {
+  background-color: green;
+  border-radius: 50%;
+}
+#div4 {
+  background-color: yellow;
+  border-radius: 50%;
+}
+
+@keyframes moveright {
+  from {
+    translate: 0 0;
+  }
+
+  to {
+    translate: 500px 0;
+  }
+}
